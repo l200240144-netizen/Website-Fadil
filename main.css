@@ -365,6 +365,7 @@ a:focus, button:focus, input:focus, textarea:focus {
     gap: 10px;
   }
 }
+/* SOCIAL MEDIA */
 .social-media {
   margin-top: 30px;
   display: flex;

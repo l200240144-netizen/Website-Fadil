@@ -365,3 +365,29 @@ a:focus, button:focus, input:focus, textarea:focus {
     gap: 10px;
   }
 }
+.social-media {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.social-media a {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #6a5cff, #8f44fd);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 22px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px rgba(106, 92, 255, 0.3);
+}
+
+.social-media a:hover {
+  transform: translateY(-5px) scale(1.1);
+  box-shadow: 0 10px 25px rgba(106, 92, 255, 0.5);
+}
